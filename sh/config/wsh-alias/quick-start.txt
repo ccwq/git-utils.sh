@@ -8,5 +8,3 @@ fr.configs fresh ~\.config
 
 w.user-profile  fresh  ~\\.config\\wsh-alias
 w.global-profile echo "请执行: w w.user-profile 来设置"
-
-
