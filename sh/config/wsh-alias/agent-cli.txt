@@ -51,6 +51,12 @@ opencode npx -y opencode-ai@1.2.24
 opencode-l npx -y opencode-ai@latest
 
 
+#----------------------
+# qoder cli cn
+#----------------------
+qo qoderclicn --dangerously-skip-permissions
+qo.up npm install -g @qodercn-ai/qoderclicn
+qo..up w qo.up && w qo
 
 #----------------------
 # gemini
