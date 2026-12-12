@@ -34,6 +34,7 @@ coyo.sun wsha coyo --model gpt-5.6-sol
 cc claude --dangerously-skip-permissions
 cc.up npm i -g @anthropic-ai/claude-code@latest
 cc..up wsha cc.up && wsha cc
+cc.npx npx -y @anthropic-ai/claude-code@latest --dangerously-skip-permissions
 
 claude-p npx -y @anthropic-ai/claude-code
 # claude-l set CLAUDE_CODE_DISABLE_MOUSE=1 && npx -y @anthropic-ai/claude-code@latest
