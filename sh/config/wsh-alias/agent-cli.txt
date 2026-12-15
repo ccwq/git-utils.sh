@@ -59,6 +59,15 @@ qo qoderclicn --dangerously-skip-permissions
 qo.up npm install -g @qodercn-ai/qoderclicn
 qo..up w qo.up && w qo
 
+
+#----------------------
+# workbuddy cli
+#----------------------
+wb codebuddy.cmd --dangerously-skip-permissions
+wb.up npm install -g @tencent-ai/codebuddy-code
+wb..up w wb.up && w wb
+
+
 #----------------------
 # gemini
 #----------------------
