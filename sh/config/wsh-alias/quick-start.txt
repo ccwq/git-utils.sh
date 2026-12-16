@@ -5,6 +5,9 @@ fr.ssh fresh ~\.ssh
 fr.hosts fresh C:\\Windows\\System32\\drivers\\etc
 fr.configs fresh ~\.config
 
+fr.hc fresh ~/AppData/Roaming/herdr-core
+
+
 
 w.user-profile  fresh  ~\\.config\\wsh-alias
 w.global-profile echo "请执行: w w.user-profile 来设置"
