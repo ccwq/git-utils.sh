@@ -66,6 +66,16 @@ qo..up w qo.up && w qo
 wb codebuddy.cmd --dangerously-skip-permissions
 wb.up npm install -g @tencent-ai/codebuddy-code
 wb..up w wb.up && w wb
+wb.npx npx -y @tencent-ai/codebuddy-code --dangerously-skip-permissions
+
+
+#----------------------
+# pi agent
+#----------------------
+pi pi --dangerously-skip-permissions
+pi.up npm install -g @earendil-works/pi-coding-agent
+pi..up w pi.up && w pi
+pi.npx npx -y @earendil-works/pi-coding-agent --dangerously-skip-permissions
 
 
 #----------------------
