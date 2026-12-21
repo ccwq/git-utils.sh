@@ -73,14 +73,19 @@ wb.npx npx -y @tencent-ai/codebuddy-code --dangerously-skip-permissions
 # pi agent
 #----------------------
 # pi pi --dangerously-skip-permissions
+# 需要安装yolo插件才能yolo
 pi pi --perm yolo
 pi.up npm install -g @earendil-works/pi-coding-agent
 pi..up w pi.up && w pi
-pi.npx npx -y @earendil-works/pi-coding-agent --dangerously-skip-permissions
+pi.npx npx -y @earendil-works/pi-coding-agent --perm yolo
 pi.web.up npm i -g @agegr/pi-web@latest
 pi.web pi-web
 
+# 安装yolo模式插件
+pi.permission-modes npm install npm:pi-permission-modes
 
+# 下载资源
+"pi.download **" w pi --model gl-flash -p "/aira-down 下载下面的url资源到系统download: $$"
 
 pi.git-up-pcP w pi "$git-up -pcP"
 
